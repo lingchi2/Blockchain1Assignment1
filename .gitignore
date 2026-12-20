@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+chain.json
+chain.json.tmp
+.coverage
+.pytest_cache/
