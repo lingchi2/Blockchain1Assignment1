@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+chain_pos.json
+chain_pos.json.tmp
+wallet*.json
+wallet*.json.tmp
+attacks/
